@@ -1,0 +1,437 @@
+{
+  "files": [
+    {
+      "artifactId": "agent_spec_nightshift-quality-crew-json",
+      "fingerprint": "fnv1a64:f570f9c7fb50e57b",
+      "id": "nightshift-quality-crew",
+      "kind": "agent_spec",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "contentType": "application/json",
+            "id": "nightshift-quality-crew",
+            "kind": "agent_spec"
+          }
+        }
+      },
+      "path": ".omega/framework/nightshift-quality-crew/agents/nightshift-quality-crew.json",
+      "uri": "omega://framework/nightshift-quality-crew-framework/agents/nightshift-quality-crew.json"
+    },
+    {
+      "artifactId": "workflow_nightshift-quality-crew-workflow-json",
+      "fingerprint": "fnv1a64:2774e3b2d90ecd8c",
+      "id": "nightshift-quality-crew-workflow",
+      "kind": "workflow",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "contentType": "application/json",
+            "id": "nightshift-quality-crew-workflow",
+            "kind": "workflow"
+          }
+        }
+      },
+      "path": ".omega/framework/nightshift-quality-crew/workflows/nightshift-quality-crew-workflow.json",
+      "uri": "omega://framework/nightshift-quality-crew-framework/workflows/nightshift-quality-crew-workflow.json"
+    },
+    {
+      "artifactId": "eval_nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval-json",
+      "fingerprint": "fnv1a64:0b400ae2d1d3225f",
+      "id": "nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval",
+      "kind": "eval_suite",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "contentType": "application/json",
+            "id": "nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval",
+            "kind": "eval_suite"
+          }
+        }
+      },
+      "path": ".omega/framework/nightshift-quality-crew/evals/nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval.json",
+      "uri": "omega://framework/nightshift-quality-crew-framework/evals/nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval.json"
+    },
+    {
+      "artifactId": "eval_nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval-json",
+      "fingerprint": "fnv1a64:f4d2e3b56a7f5f65",
+      "id": "nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval",
+      "kind": "workflow_eval_suite",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "contentType": "application/json",
+            "id": "nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval",
+            "kind": "workflow_eval_suite"
+          }
+        }
+      },
+      "path": ".omega/framework/nightshift-quality-crew/workflow-evals/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval.json",
+      "uri": "omega://framework/nightshift-quality-crew-framework/workflow-evals/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval.json"
+    },
+    {
+      "artifactId": "custom_nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization-json",
+      "fingerprint": "fnv1a64:4f022056a76879e9",
+      "id": "nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization",
+      "kind": "agent_optimization_plan",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "contentType": "application/json",
+            "id": "nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization",
+            "kind": "agent_optimization_plan"
+          }
+        }
+      },
+      "path": ".omega/framework/nightshift-quality-crew/optimizations/nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization.json",
+      "uri": "omega://framework/nightshift-quality-crew-framework/optimizations/nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization.json"
+    },
+    {
+      "artifactId": "custom_nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization-json",
+      "fingerprint": "fnv1a64:d21918f21d4b444a",
+      "id": "nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization",
+      "kind": "workflow_optimization_plan",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "contentType": "application/json",
+            "id": "nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization",
+            "kind": "workflow_optimization_plan"
+          }
+        }
+      },
+      "path": ".omega/framework/nightshift-quality-crew/optimizations/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization.json",
+      "uri": "omega://framework/nightshift-quality-crew-framework/optimizations/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization.json"
+    }
+  ],
+  "id": "nightshift-quality-crew-framework",
+  "metadata": {
+    "category": "enterprise",
+    "omega": {
+      "framework": {
+        "agents": 1,
+        "bundleId": "nightshift-quality-crew-framework",
+        "evalSuites": 1,
+        "files": 6,
+        "manifest": "omega.framework",
+        "optimizationPlans": 2,
+        "releaseArtifacts": 6,
+        "releaseCommandPlan": {
+          "bundleId": "nightshift-quality-crew-framework",
+          "command": "omega",
+          "commands": [
+            {
+              "args": [
+                "omega",
+                "framework",
+                "check",
+                ".omega/framework/nightshift-quality-crew/omega.framework.json",
+                "--json"
+              ],
+              "id": "nightshift-quality-crew-framework-framework-check",
+              "label": "Check framework bundle",
+              "metadata": {
+                "bundleId": "nightshift-quality-crew-framework",
+                "kind": "framework_check"
+              },
+              "produces": [
+                ".omega/framework/nightshift-quality-crew-framework.framework-check.json"
+              ],
+              "stdoutPath": ".omega/framework/nightshift-quality-crew-framework.framework-check.json"
+            },
+            {
+              "args": [
+                "omega",
+                "eval",
+                "--spec",
+                ".omega/framework/nightshift-quality-crew/agents/nightshift-quality-crew.json",
+                "--suite",
+                ".omega/framework/nightshift-quality-crew/evals/nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval.json",
+                "--json"
+              ],
+              "consumes": [
+                ".omega/framework/nightshift-quality-crew/agents/nightshift-quality-crew.json",
+                ".omega/framework/nightshift-quality-crew/evals/nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval.json"
+              ],
+              "id": "nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval-eval",
+              "label": "Run agent eval nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval",
+              "metadata": {
+                "agentId": "nightshift-quality-crew",
+                "bundleId": "nightshift-quality-crew-framework",
+                "evalSuiteId": "nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval",
+                "kind": "agent_eval"
+              },
+              "produces": [
+                ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval.eval.json"
+              ],
+              "stdoutPath": ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval.eval.json"
+            },
+            {
+              "args": [
+                "omega",
+                "workflow",
+                "eval",
+                ".omega/framework/nightshift-quality-crew/workflows/nightshift-quality-crew-workflow.json",
+                "--suite",
+                ".omega/framework/nightshift-quality-crew/workflow-evals/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval.json",
+                "--json"
+              ],
+              "consumes": [
+                ".omega/framework/nightshift-quality-crew/workflows/nightshift-quality-crew-workflow.json",
+                ".omega/framework/nightshift-quality-crew/workflow-evals/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval.json"
+              ],
+              "id": "nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval-workflow-eval",
+              "label": "Run workflow eval nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval",
+              "metadata": {
+                "bundleId": "nightshift-quality-crew-framework",
+                "evalSuiteId": "nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval",
+                "kind": "workflow_eval",
+                "workflowId": "nightshift-quality-crew-workflow"
+              },
+              "produces": [
+                ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval.workflow-eval.json"
+              ],
+              "stdoutPath": ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval.workflow-eval.json"
+            },
+            {
+              "args": [
+                "omega",
+                "optimize",
+                "--plan",
+                ".omega/framework/nightshift-quality-crew/optimizations/nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization.json",
+                "--json"
+              ],
+              "consumes": [
+                ".omega/framework/nightshift-quality-crew/optimizations/nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization.json"
+              ],
+              "id": "nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization-optimization",
+              "label": "Run agent optimization nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization",
+              "metadata": {
+                "bundleId": "nightshift-quality-crew-framework",
+                "kind": "agent_optimization",
+                "optimizationPlanId": "nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization"
+              },
+              "produces": [
+                ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization.optimization.json"
+              ],
+              "stdoutPath": ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization.optimization.json"
+            },
+            {
+              "args": [
+                "omega",
+                "workflow",
+                "optimize",
+                "--plan",
+                ".omega/framework/nightshift-quality-crew/optimizations/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization.json",
+                "--json"
+              ],
+              "consumes": [
+                ".omega/framework/nightshift-quality-crew/optimizations/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization.json"
+              ],
+              "id": "nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization-optimization",
+              "label": "Run workflow optimization nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization",
+              "metadata": {
+                "bundleId": "nightshift-quality-crew-framework",
+                "kind": "workflow_optimization",
+                "optimizationPlanId": "nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization"
+              },
+              "produces": [
+                ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization.workflow-optimization.json"
+              ],
+              "stdoutPath": ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization.workflow-optimization.json"
+            },
+            {
+              "args": [
+                "omega",
+                "release",
+                "create",
+                "--spec",
+                ".omega/framework/nightshift-quality-crew/agents/nightshift-quality-crew.json",
+                "--store",
+                ".omega/releases.json",
+                "--policy",
+                "{\"id\":\"framework-agent-release\",\"requireContract\":true,\"requireContractPolicy\":true,\"requireFrameworkCheck\":true,\"requireEvalPass\":true,\"requireOptimizationEvidence\":true,\"requireManualApproval\":false,\"allowWarnings\":false}",
+                "--framework-check-result",
+                ".omega/framework/nightshift-quality-crew-framework.framework-check.json",
+                "--eval-result",
+                ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval.eval.json",
+                "--optimization-result",
+                ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization.optimization.json",
+                "--json"
+              ],
+              "consumes": [
+                ".omega/framework/nightshift-quality-crew/agents/nightshift-quality-crew.json",
+                ".omega/framework/nightshift-quality-crew-framework.framework-check.json",
+                ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval.eval.json",
+                ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization.optimization.json"
+              ],
+              "id": "nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization-release",
+              "label": "Create governed agent release nightshift-quality-crew",
+              "metadata": {
+                "agentId": "nightshift-quality-crew",
+                "bundleId": "nightshift-quality-crew-framework",
+                "kind": "agent_release",
+                "optimizationPlanId": "nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization"
+              },
+              "produces": [
+                ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization.release.json"
+              ],
+              "stdoutPath": ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization.release.json"
+            },
+            {
+              "args": [
+                "omega",
+                "release",
+                "create",
+                "--spec",
+                ".omega/framework/nightshift-quality-crew/agents/nightshift-quality-crew.json",
+                "--store",
+                ".omega/releases.json",
+                "--policy",
+                "{\"id\":\"framework-workflow-release\",\"requireContract\":true,\"requireContractPolicy\":true,\"requireFrameworkCheck\":true,\"requireWorkflowEvalPass\":true,\"requireWorkflowOptimizationEvidence\":true,\"requireWorkflowCommunicationProfileEvidence\":false,\"requireWorkflowCommunicationPolicyEvidence\":false,\"requireManualApproval\":false,\"allowWarnings\":false}",
+                "--framework-check-result",
+                ".omega/framework/nightshift-quality-crew-framework.framework-check.json",
+                "--workflow-eval-result",
+                ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval.workflow-eval.json",
+                "--workflow-optimization-result",
+                ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization.workflow-optimization.json",
+                "--json"
+              ],
+              "consumes": [
+                ".omega/framework/nightshift-quality-crew/agents/nightshift-quality-crew.json",
+                ".omega/framework/nightshift-quality-crew-framework.framework-check.json",
+                ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval.workflow-eval.json",
+                ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization.workflow-optimization.json"
+              ],
+              "id": "nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization-release",
+              "label": "Create governed workflow release nightshift-quality-crew-workflow",
+              "metadata": {
+                "agentId": "nightshift-quality-crew",
+                "autoWorkflowCommunicationPolicy": false,
+                "bundleId": "nightshift-quality-crew-framework",
+                "kind": "workflow_release",
+                "optimizationPlanId": "nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization",
+                "protocolEvolutionRequired": false,
+                "workflowId": "nightshift-quality-crew-workflow"
+              },
+              "produces": [
+                ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization.release.json"
+              ],
+              "stdoutPath": ".omega/framework/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization.release.json"
+            }
+          ],
+          "id": "nightshift-quality-crew-framework-release-command-plan",
+          "stores": {
+            "releaseStore": ".omega/releases.json",
+            "workflowCommunicationPolicyStore": ".omega/workflow-communication-policies.json"
+          }
+        },
+        "source": "@omega/core/framework",
+        "workflowEvalSuites": 1,
+        "workflows": 1
+      }
+    },
+    "omegaSchemaArtifactKind": "framework_bundle",
+    "omegaSchemaVersion": "2026-05-25",
+    "signals": [
+      "governed"
+    ],
+    "source": "omega.init"
+  },
+  "name": "Nightshift Quality Crew Framework Bundle",
+  "releaseArtifacts": [
+    {
+      "fingerprint": "fnv1a64:f570f9c7fb50e57b",
+      "id": "agent_spec_nightshift-quality-crew-json",
+      "kind": "agent_spec",
+      "metadata": {
+        "agentId": "nightshift-quality-crew",
+        "omega": {
+          "framework": {
+            "bundleId": "nightshift-quality-crew-framework",
+            "contentType": "application/json"
+          }
+        }
+      },
+      "uri": "omega://framework/nightshift-quality-crew-framework/agents/nightshift-quality-crew.json"
+    },
+    {
+      "fingerprint": "fnv1a64:2774e3b2d90ecd8c",
+      "id": "workflow_nightshift-quality-crew-workflow-json",
+      "kind": "workflow",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "bundleId": "nightshift-quality-crew-framework",
+            "contentType": "application/json"
+          }
+        },
+        "workflowId": "nightshift-quality-crew-workflow"
+      },
+      "uri": "omega://framework/nightshift-quality-crew-framework/workflows/nightshift-quality-crew-workflow.json"
+    },
+    {
+      "fingerprint": "fnv1a64:0b400ae2d1d3225f",
+      "id": "eval_nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval-json",
+      "kind": "eval",
+      "metadata": {
+        "evalSuiteId": "nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval",
+        "evaluator": "agent",
+        "omega": {
+          "framework": {
+            "bundleId": "nightshift-quality-crew-framework",
+            "contentType": "application/json"
+          }
+        }
+      },
+      "uri": "omega://framework/nightshift-quality-crew-framework/evals/nightshift-quality-crew-framework-nightshift-quality-crew-agent-eval.json"
+    },
+    {
+      "fingerprint": "fnv1a64:f4d2e3b56a7f5f65",
+      "id": "eval_nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval-json",
+      "kind": "eval",
+      "metadata": {
+        "evalSuiteId": "nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval",
+        "evaluator": "workflow",
+        "omega": {
+          "framework": {
+            "bundleId": "nightshift-quality-crew-framework",
+            "contentType": "application/json"
+          }
+        }
+      },
+      "uri": "omega://framework/nightshift-quality-crew-framework/workflow-evals/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-eval.json"
+    },
+    {
+      "fingerprint": "fnv1a64:f19147ae0e920c60",
+      "id": "custom_nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization-json",
+      "kind": "custom",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "bundleId": "nightshift-quality-crew-framework",
+            "contentType": "application/json"
+          }
+        },
+        "optimizationPlanId": "nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization",
+        "optimizer": "agent"
+      },
+      "uri": "omega://framework/nightshift-quality-crew-framework/optimizations/nightshift-quality-crew-framework-nightshift-quality-crew-agent-optimization.json"
+    },
+    {
+      "fingerprint": "fnv1a64:0a7b831b5820c5c1",
+      "id": "custom_nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization-json",
+      "kind": "custom",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "bundleId": "nightshift-quality-crew-framework",
+            "contentType": "application/json"
+          }
+        },
+        "optimizationPlanId": "nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization",
+        "optimizer": "workflow"
+      },
+      "uri": "omega://framework/nightshift-quality-crew-framework/optimizations/nightshift-quality-crew-framework-nightshift-quality-crew-workflow-workflow-optimization.json"
+    }
+  ]
+}
